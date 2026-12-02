@@ -197,6 +197,11 @@
   .lg.mine { border: 2px solid var(--ink); }
   .day-people { display: none; }
 
+  @media (max-width: 400px) {
+    .day { min-height: 46px; }
+    .card { padding: 14px; }
+  }
+
   /* summary */
   .sum-head { display: flex; align-items: baseline; justify-content: space-between; gap: 8px; margin-bottom: 4px; }
   .sum-title { font-size: 16px; font-weight: 800; letter-spacing: -0.02em; }
@@ -214,7 +219,7 @@
   .result-names { font-size: 11.5px; color: var(--muted); margin-top: 2px; }
   .result-item.best .result-names { color: var(--all); }
   .badge { font-size: 11px; font-weight: 700; padding: 4px 9px; border-radius: 999px; white-space: nowrap; }
-  .badge.all { background: var(--all); color: #fff; }
+  .badge.all { background: var(--all); color: var(--card); }
   .badge.part { background: var(--part-soft); color: var(--part-ink); border: 1px solid var(--part-line); }
   .result-list .empty {
     font-size: 12.5px; color: var(--muted); line-height: 1.6;
